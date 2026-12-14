@@ -36,6 +36,7 @@ and keep them running unattended.
 | [sentra](https://github.com/zcj-dev/sentra) | Edge agent runtime with adaptive sidecar: timeouts, format fixes, audit trail | Python | 17 |
 | [sentra-pack-devicecheck](https://github.com/zcj-dev/sentra-pack-devicecheck) | Read-only device check: "can this PC run a local model?" in 5 minutes | PowerShell · Python | — |
 | [sentra-pack-acceptance](https://github.com/zcj-dev/sentra-pack-acceptance) | Acceptance evidence: four-axis checks + SHA-256 forgery verification | Python | — |
+| [agent-skills](https://github.com/zcj-dev/agent-skills) | Reusable SKILL.md SOPs for coding agents: scraping ops, root-cause debugging, refactor-test | Markdown · Skills | — |
 
 Every repo with tests runs an **offline** suite in CI — no network, no API key, no Ollama.
 
