@@ -39,8 +39,9 @@ and keep them running unattended.
 | [agent-skills](https://github.com/zcj-dev/agent-skills) | Reusable SKILL.md SOPs for coding agents: scraping ops, root-cause debugging, refactor-test | Markdown · Skills | 10 |
 
 Every repo with tests runs an **offline** suite in CI — no network, no API key, no Ollama.
-Every public repo ships a tagged release and inherits community health files from
+Every repository above is public, ships a tagged release, and inherits community health files from
 [`zcj-dev/.github`](https://github.com/zcj-dev/.github) (contributing, security policy, issue/PR templates).
+Sample data in the delivery packs is sanitized — no real client names, hosts or paths.
 
 ## Stack
 
