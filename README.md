@@ -31,7 +31,7 @@ and keep them running unattended.
 | [dsh-open-source](https://github.com/zcj-dev/dsh-open-source) | Local OpenAI-compatible API + JSON workflow engine + stdio MCP server | Node.js · MCP | 16 |
 | [control-station](https://github.com/zcj-dev/control-station) | VPS-relayed control plane: task queue, auth, crash recovery across two machines | Python · nginx | 6 |
 | [free-api-scraper](https://github.com/zcj-dev/free-api-scraper) | Web fetch → LLM structured extraction, cron-scheduled | Python · Actions | 4 |
-| [z-eryuan](https://github.com/zcj-dev/z-eryuan) | Local-first desktop chat client for any OpenAI-compatible endpoint | Electron | — |
+| [z-eryuan](https://github.com/zcj-dev/z-eryuan) | Local-first desktop chat client for any OpenAI-compatible endpoint | Electron | 16 |
 | [alita](https://github.com/zcj-dev/alita) | z-eryuan agent runtime: ReAct, three-tier memory, planning, RAG — hand-written | Python | 31 |
 | [sentra](https://github.com/zcj-dev/sentra) | Edge agent runtime with adaptive sidecar: timeouts, format fixes, audit trail | Python | 17 |
 | [sentra-pack-devicecheck](https://github.com/zcj-dev/sentra-pack-devicecheck) | Read-only device check: "can this PC run a local model?" in 5 minutes | PowerShell · Python | 4 |
