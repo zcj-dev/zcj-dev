@@ -34,8 +34,8 @@ and keep them running unattended.
 | [z-eryuan](https://github.com/zcj-dev/z-eryuan) | Local-first desktop chat client for any OpenAI-compatible endpoint | Electron | — |
 | [alita](https://github.com/zcj-dev/alita) | z-eryuan agent runtime: ReAct, three-tier memory, planning, RAG — hand-written | Python | 31 |
 | [sentra](https://github.com/zcj-dev/sentra) | Edge agent runtime with adaptive sidecar: timeouts, format fixes, audit trail | Python | 17 |
-| [sentra-pack-devicecheck](https://github.com/zcj-dev/sentra-pack-devicecheck) | Read-only device check: "can this PC run a local model?" in 5 minutes | PowerShell · Python | — |
-| [sentra-pack-acceptance](https://github.com/zcj-dev/sentra-pack-acceptance) | Acceptance evidence: four-axis checks + SHA-256 forgery verification | Python | — |
+| [sentra-pack-devicecheck](https://github.com/zcj-dev/sentra-pack-devicecheck) | Read-only device check: "can this PC run a local model?" in 5 minutes | PowerShell · Python | 4 |
+| [sentra-pack-acceptance](https://github.com/zcj-dev/sentra-pack-acceptance) | Acceptance evidence: four-axis checks + SHA-256 forgery verification | Python | 6 |
 | [agent-skills](https://github.com/zcj-dev/agent-skills) | Reusable SKILL.md SOPs for coding agents: scraping ops, root-cause debugging, refactor-test | Markdown · Skills | 10 |
 
 Every repo with tests runs an **offline** suite in CI — no network, no API key, no Ollama.
