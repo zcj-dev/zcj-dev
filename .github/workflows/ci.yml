@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  profile-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Ensure required files exist
+        run: |
+          REQUIRED=(README.md LICENSE CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md)
+          for f in "${REQUIRED[@]}"; do
+            if [ ! -f "$f" ]; then
+              echo "::error file=$f::Missing required file: $f"
+              exit 1
+            fi
+          done
+          echo "All required profile files present."
+
+      - name: Validate YAML workflow files
+        run: |
+          for f in .github/workflows/*.yml .github/workflows/*.yaml; do
+            [ -f "$f" ] || continue
+            python -c "import yaml,sys; yaml.safe_load(open('$f'))" || { echo "::error file=$f::Invalid YAML: $f"; exit 1; }
+          done
+          echo "All workflow YAML files are valid."
+
+      - name: Check markdown links (offline-friendly)
+        uses: gaurav-nelson/github-action-markdown-link-check@v1
+        with:
+          config-file: .github/workflows/link-check.config.json
+        # Continues on error so a dead external link does not block CI for a profile repo.
+        continue-on-error: true
